@@ -45,8 +45,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0
       astro-seo:
-        specifier: ^1.1.0
-        version: 1.1.0(prettier-plugin-astro@1.1.2(prettier@3.9.6))(prettier@3.9.6)(typescript@6.0.3)
+        specifier: ^1.2.0
+        version: 1.2.0
       tailwindcss:
         specifier: ^4.3.3
         version: 4.3.3
@@ -1545,8 +1545,8 @@ packages:
   astro-navbar@2.4.0:
     resolution: {integrity: sha512-UhQnU8lz3a0NKL5gTBXFwYg1CVzP/DNlw1z6qW7f9Q1j33oMHdjwX/TmC2/xkJTKeq4a2RxgaqeJ+6CxCxRELg==}
 
-  astro-seo@1.1.0:
-    resolution: {integrity: sha512-G6LDNDyga30o+52v58jU7C35n3cORUzk7RSuY+xf/ZRbW6JiNplyaOO1VoYVKO+xzYNaBcxqNln2RFRR/wgJNQ==}
+  astro-seo@1.2.0:
+    resolution: {integrity: sha512-ZqS2ZLKJ9GZwcONho9W95xkGBWuPpikTsMBzjuq/6CKtKUEgMDbSZkoLwoZsmLVq/p52T4z7JwgjC3AtMg7Trg==}
 
   astro@7.4.7:
     resolution: {integrity: sha512-fH54IOaCkZY1paEjygKn8CPfuJ3w8ns7PourcPML5AouJkQuTBqBQ2RbbIbBhutZbg2qn5se6Yl9DYybzqjC0Q==}
@@ -4776,13 +4776,7 @@ snapshots:
 
   astro-navbar@2.4.0: {}
 
-  astro-seo@1.1.0(prettier-plugin-astro@1.1.2(prettier@3.9.6))(prettier@3.9.6)(typescript@6.0.3):
-    dependencies:
-      '@astrojs/check': 0.9.12(prettier-plugin-astro@1.1.2(prettier@3.9.6))(prettier@3.9.6)(typescript@6.0.3)
-    transitivePeerDependencies:
-      - prettier
-      - prettier-plugin-astro
-      - typescript
+  astro-seo@1.2.0: {}
 
   astro@7.4.7(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
